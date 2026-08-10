@@ -19,7 +19,7 @@ return new class extends Migration
     public function down(): void
     {
         Schema::table('contact_messages', function (Blueprint $table) {
-             $table->dropColumn('is_read');
+            $table->dropColumn('is_read');
         });
     }
 };
