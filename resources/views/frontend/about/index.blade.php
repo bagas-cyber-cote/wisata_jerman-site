@@ -434,81 +434,51 @@
                     class="w-16 h-16 rounded-full bg-pink-100 flex items-center justify-center text-3xl">
 
                     🖼️
-
                 </div>
-
                 <h3
                     class="mt-6 text-5xl font-bold text-slate-900">
-
                     {{ $galleryCount }}
-
                 </h3>
-
                 <p
                     class="mt-2 text-slate-500">
-
                     Gallery
-
                 </p>
-
             </div>
-
             {{-- Article --}}
             <div
                 class="rounded-3xl bg-white p-8 shadow-lg transition duration-300 hover:-translate-y-2 hover:shadow-xl">
-
                 <div
                     class="w-16 h-16 rounded-full bg-orange-100 flex items-center justify-center text-3xl">
-
                     📰
-
                 </div>
-
                 <h3
                     class="mt-6 text-5xl font-bold text-slate-900">
-
                     {{ $articleCount }}
-
                 </h3>
-
                 <p
                     class="mt-2 text-slate-500">
-
                     Articles
-
                 </p>
-
             </div>
-
             {{-- Category --}}
             <div
                 class="rounded-3xl bg-white p-8 shadow-lg transition duration-300 hover:-translate-y-2 hover:shadow-xl">
-
                 <div
                     class="w-16 h-16 rounded-full bg-emerald-100 flex items-center justify-center text-3xl">
-
                     🏷️
-
                 </div>
-
                 <h3
                     class="mt-6 text-5xl font-bold text-slate-900">
-
                     {{ $categoryCount }}
-
                 </h3>
 
                 <p
                     class="mt-2 text-slate-500">
-
                     Categories
-
                 </p>
 
             </div>
-
         </div>
-
     </div>
 
 </section>
